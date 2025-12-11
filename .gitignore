@@ -1,0 +1,7 @@
+.vscode/
+AppData/
+*.bin
+*.exe
+*.dll
+node_modules/
+dist/
